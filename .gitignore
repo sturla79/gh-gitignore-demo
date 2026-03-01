@@ -1,0 +1,8 @@
+# Ignore single file
+demofile.txt
+
+# ignore all files within the 'build' folder
+build/
+
+# ignore all files that have the extension '.log'
+*.log
